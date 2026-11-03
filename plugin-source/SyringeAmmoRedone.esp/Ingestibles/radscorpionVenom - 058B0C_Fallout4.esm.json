@@ -1,0 +1,57 @@
+{
+  "FormKey": "058B0C:Fallout4.esm",
+  "EditorID": "radscorpionVenom",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Radscorpion Venom"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000807:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "249C47:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Does 300 points of damage over 20 seconds to target."
+  },
+  "Weight": 0.1,
+  "Value": 65,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "245D01:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0628E8:Fallout4.esm",
+      "Data": {
+        "Magnitude": 15.0,
+        "Duration": 20
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x9CB568",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetIsReference",
+            "ParameterOneRecord": "000014:Fallout4.esm",
+            "ParameterOneNumber": 20
+          }
+        }
+      ]
+    }
+  ]
+}

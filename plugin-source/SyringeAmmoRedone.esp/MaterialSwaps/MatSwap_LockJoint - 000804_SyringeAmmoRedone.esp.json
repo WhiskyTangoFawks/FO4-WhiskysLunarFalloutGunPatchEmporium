@@ -1,0 +1,10 @@
+{
+  "FormKey": "000804:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_LockJoint",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\LockJoint.bgsm"
+    }
+  ]
+}

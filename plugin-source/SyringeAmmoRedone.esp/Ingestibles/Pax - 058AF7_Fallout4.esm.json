@@ -1,0 +1,45 @@
+{
+  "FormKey": "058AF7:Fallout4.esm",
+  "EditorID": "Pax",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Pax"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000806:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "249C47:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Chance to make the target non-violent for 1 minute."
+  },
+  "Weight": 0.1,
+  "Value": 39,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "02BAF2:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0644DA:Fallout4.esm",
+      "Data": {
+        "Magnitude": 999.0,
+        "Duration": 60
+      }
+    }
+  ]
+}

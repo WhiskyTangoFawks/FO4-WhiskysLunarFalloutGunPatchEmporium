@@ -1,0 +1,52 @@
+{
+  "FormKey": "058AEA:Fallout4.esm",
+  "EditorID": "BloatflyLarva",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Bloatfly Larva"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000802:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "249C47:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "120 points of poison over time, with a chance on death for target to spawn a bloatfly."
+  },
+  "Weight": 0.1,
+  "Value": 10,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "02BAF2:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0644DC:Fallout4.esm",
+      "Data": {
+        "Magnitude": 60.0,
+        "Duration": 90
+      }
+    },
+    {
+      "BaseEffect": "0628E8:Fallout4.esm",
+      "Data": {
+        "Magnitude": 2.0,
+        "Duration": 60
+      }
+    }
+  ]
+}

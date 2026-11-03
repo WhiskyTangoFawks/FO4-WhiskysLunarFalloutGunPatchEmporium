@@ -1,0 +1,14 @@
+{
+  "FormKey": "000801:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_BleedOut",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\BleedOut.bgsm"
+    },
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoNeedle.bgsm",
+      "ReplacementMaterial": "Props\\BleedOutNeedle.bgsm"
+    }
+  ]
+}

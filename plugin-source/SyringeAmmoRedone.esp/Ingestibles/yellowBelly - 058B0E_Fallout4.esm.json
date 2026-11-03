@@ -1,0 +1,45 @@
+{
+  "FormKey": "058B0E:Fallout4.esm",
+  "EditorID": "yellowBelly",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Yellow Belly"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000808:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "0AE46B:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Chance on hit to cause target to flee for 1 minute."
+  },
+  "Weight": 0.1,
+  "Value": 55,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "09CB61:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0628EA:Fallout4.esm",
+      "Data": {
+        "Magnitude": 95.0,
+        "Duration": 60
+      }
+    }
+  ]
+}

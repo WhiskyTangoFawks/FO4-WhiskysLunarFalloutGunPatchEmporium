@@ -1,0 +1,10 @@
+{
+  "FormKey": "000802:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_BloatflyLarva",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\BloatflyLarva.bgsm"
+    }
+  ]
+}

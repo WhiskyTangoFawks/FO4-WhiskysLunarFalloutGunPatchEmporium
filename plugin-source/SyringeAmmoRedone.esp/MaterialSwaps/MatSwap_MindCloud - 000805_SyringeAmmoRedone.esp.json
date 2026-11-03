@@ -1,0 +1,10 @@
+{
+  "FormKey": "000805:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_MindCloud",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\MindCloud.bgsm"
+    }
+  ]
+}

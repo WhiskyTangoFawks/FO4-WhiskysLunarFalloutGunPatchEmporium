@@ -1,0 +1,10 @@
+{
+  "FormKey": "000808:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_YellowBelly",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\YellowBelly.bgsm"
+    }
+  ]
+}

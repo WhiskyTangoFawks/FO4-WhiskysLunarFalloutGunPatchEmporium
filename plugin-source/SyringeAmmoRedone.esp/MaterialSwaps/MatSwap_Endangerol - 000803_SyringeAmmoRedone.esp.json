@@ -1,0 +1,10 @@
+{
+  "FormKey": "000803:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_Endangerol",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\Endangerol.bgsm"
+    }
+  ]
+}

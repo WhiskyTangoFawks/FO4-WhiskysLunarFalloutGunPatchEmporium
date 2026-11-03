@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["optional"]},
+{"compile":["SyringeAmmoRedone.esp"]}
+]}

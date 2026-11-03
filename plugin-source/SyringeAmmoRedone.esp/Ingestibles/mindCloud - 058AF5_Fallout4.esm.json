@@ -1,0 +1,95 @@
+{
+  "FormKey": "058AF5:Fallout4.esm",
+  "EditorID": "mindCloud",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Mind Cloud"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000805:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "249C47:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Target believes the player has vanished and has a reduced chance to detect you for 45 seconds."
+  },
+  "Weight": 0.1,
+  "Value": 73,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "02BAF2:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "17E8F8:Fallout4.esm",
+      "Data": {
+        "Magnitude": 999.0,
+        "Duration": 45
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x9CB568",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetIsReference",
+            "ParameterOneRecord": "000014:Fallout4.esm",
+            "ParameterOneNumber": 20
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "17E8FB:Fallout4.esm",
+      "Data": {
+        "Magnitude": 100.0,
+        "Duration": 45
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x9CB568",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetIsReference",
+            "ParameterOneRecord": "000014:Fallout4.esm",
+            "ParameterOneNumber": 20
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "17E8F9:Fallout4.esm",
+      "Data": {
+        "Magnitude": 100.0,
+        "Duration": 45
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x9CB568",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetIsReference",
+            "ParameterOneRecord": "000014:Fallout4.esm",
+            "ParameterOneNumber": 20
+          }
+        }
+      ]
+    }
+  ]
+}

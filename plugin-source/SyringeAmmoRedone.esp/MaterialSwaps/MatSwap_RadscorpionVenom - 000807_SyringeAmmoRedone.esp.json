@@ -1,0 +1,10 @@
+{
+  "FormKey": "000807:SyringeAmmoRedone.esp",
+  "EditorID": "MatSwap_RadscorpionVenom",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\SyringeAmmoLabel.bgsm",
+      "ReplacementMaterial": "Props\\RadscorpionVenom.bgsm"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "FormKey": "058AF4:Fallout4.esm",
+  "EditorID": "lockJoint",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 7, 2"
+  },
+  "PreviewTransform": "247016:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Syringe - Lock Joint"
+  },
+  "Keywords": [
+    "18506F:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\SyringeAmmo.nif",
+    "Data": "0x040000000400000000000000020000000000000018DC31FF64647300B7D70CE1C1B0379C64647300B7D70CE1DF59E27C64647300B7D70CE1BF8E4DFA646473001CDB88C5",
+    "MaterialSwap": "000804:SyringeAmmoRedone.esp"
+  },
+  "PickUpSound": "249C47:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Chance to Paralyze target for 15 seconds.\r\n"
+  },
+  "Weight": 0.1,
+  "Value": 40,
+  "Flags": [
+    "NoAutoCalc"
+  ],
+  "ConsumeSound": "02BAF2:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0628EB:Fallout4.esm",
+      "Data": {
+        "Duration": 15
+      }
+    }
+  ]
+}

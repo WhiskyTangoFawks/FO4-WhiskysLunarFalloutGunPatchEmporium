@@ -1,0 +1,29 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Whisky's\ Lunar\ Fallout\ Gun\ Patch\ Emporium.manifest.json
+!/optional/
+!/optional/**
+/optional/Lunar\ -\ CrossCryolance.esp
+/optional/Lunar\ -\ DakHomemadeSaiga.esp
+/optional/Lunar\ -\ DakJudgeRevolver.esp
+/optional/Lunar\ -\ DakLolife.esp
+/optional/Lunar\ -\ DakRevolverRifle.esp
+/optional/Lunar\ -\ DakRiotShotgunVanilla.esp
+/optional/Lunar\ -\ DakRollingBlock.esp
+/optional/Lunar\ -\ DakSCAMP.esp
+/optional/Lunar\ -\ DoomDeagle.esp
+/optional/Lunar\ -\ DupletF4.esp
+/optional/Lunar\ -\ HeavySupportWeapons.esp
+/optional/Lunar\ -\ PJARPistol.esp
+/optional/Lunar\ -\ PlasmaDefenderStandalone.esp
+/optional/Lunar\ -\ RhinoM1Redux.esp
+/optional/Lunar\ -\ SMMG.esp
+/optional/Lunar\ -\ SigSauer127.esp
+/optional/Lunar\ -\ SpadeyGatlingGun.esp
+/optional/Lunar\ -\ VltSec10mmSmg.esp
+/optional/Lunar-\ TeslaHeavyGunReplacer.esp
+/optional/Webley.esp
