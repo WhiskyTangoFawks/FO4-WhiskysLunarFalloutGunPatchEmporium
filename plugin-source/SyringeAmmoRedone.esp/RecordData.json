@@ -1,0 +1,23 @@
+{
+  "ModKey": "SyringeAmmoRedone.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Chaos0321",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

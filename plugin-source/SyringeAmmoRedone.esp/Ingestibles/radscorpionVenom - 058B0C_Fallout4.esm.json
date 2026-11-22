@@ -43,7 +43,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x9CB568",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "GetIsReference",

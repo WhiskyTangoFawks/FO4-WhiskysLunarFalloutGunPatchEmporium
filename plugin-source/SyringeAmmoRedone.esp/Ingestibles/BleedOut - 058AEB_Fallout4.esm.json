@@ -43,7 +43,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x7F6C21",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "HasKeyword",
